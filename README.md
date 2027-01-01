@@ -9,7 +9,7 @@
 
 ---
 
-## > Æx-> My stack
+## Æx-> My stack
 
 <h3 align="center">Machine Learning</h3>
 
