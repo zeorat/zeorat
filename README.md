@@ -9,7 +9,7 @@
 
 ## // About me
 
-I'm an AI / ML enthusiast, and I do a bit of game development too.
+I'm an AI / ML Enthusiast, and I do a bit of Game Development too.
 
 ---
 
@@ -90,8 +90,8 @@ I'm an AI / ML enthusiast, and I do a bit of game development too.
       <br><b>C#</b>
     </td>
     <td align="center" width="120">
-      <img src="https://cdn.simpleicons.org/dotnet/4A78EB" width="48" height="48" alt=".NET"/>
-      <br><b>.NET</b>
+      <img src="https://placehold.co/96x96/4A78EB/FFFFFF.svg?text=ASM&font=roboto" width="48" height="48" alt="Assembly"/>
+      <br><b>Assembly</b>
     </td>
   </tr>
 </table>
