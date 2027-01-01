@@ -7,6 +7,8 @@
   <a href="https://x.com/zeorat0x"><img alt="X" src="https://img.shields.io/badge/X-070A1F?style=for-the-badge&logo=x&logoColor=white"/></a>
 </p>
 
+---
+
 ## [Æ˶> My stack
 
 <h3 align="center">Machine Learning</h3>
