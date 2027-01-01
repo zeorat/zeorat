@@ -111,7 +111,7 @@
 
 ---
 
-## [Æ˶˶> GitHub stats
+## [Æ˶> GitHub stats
 
 <p align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=zeorat&hide_border=true&background=070A1F&ring=4A78EB&fire=6E5CDC&currStreakLabel=4A78EB&sideLabels=C5CDF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B95C9"/>
