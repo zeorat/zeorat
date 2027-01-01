@@ -7,7 +7,7 @@
   <a href="https://x.com/zeorat0x"><img alt="X" src="https://img.shields.io/badge/X-070A1F?style=for-the-badge&logo=x&logoColor=white"/></a>
 </p>
 
----
+<img src="./divider.svg" alt="" width="100%"/>
 
 ## Æx-> My stack
 
@@ -111,7 +111,7 @@
   </tr>
 </table>
 
----
+<img src="./divider.svg" alt="" width="100%"/>
 
 ## Æx-> GitHub stats
 
