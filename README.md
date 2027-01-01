@@ -42,7 +42,7 @@ I'm an AI / ML enthusiast, and I do a bit of game development too.
   </tr>
 </table>
 
-<h3 align="center">Data</h3>
+<h3 align="center">Data Analysis</h3>
 
 <table align="center">
   <tr>
@@ -69,7 +69,7 @@ I'm an AI / ML enthusiast, and I do a bit of game development too.
   </tr>
 </table>
 
-<h3 align="center">Languages</h3>
+<h3 align="center">Programming Languages</h3>
 
 <table align="center">
   <tr>
@@ -96,7 +96,7 @@ I'm an AI / ML enthusiast, and I do a bit of game development too.
   </tr>
 </table>
 
-<h3 align="center">Infra and game dev</h3>
+<h3 align="center">Other</h3>
 
 <table align="center">
   <tr>
