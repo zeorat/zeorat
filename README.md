@@ -1,6 +1,6 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&pause=1000&color=4A78EB&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Zeorat;I'm+an+AI+%2F+ML+Enthusiast;and+a+bit+of+Game+Developer" alt="Hi, I'm Zeorat"/></p>
 
-<p align="center"><img src="./banner.svg" alt="Zeorat banner" width="100%"/></p>
+<p align="center"><img src="./bannertui.svg" alt="Zeorat banner" width="100%"/></p>
 
 <p align="center">
   <a href="https://reddit.com/user/zeorat"><img alt="Reddit" src="https://img.shields.io/badge/Reddit-1F3EBE?style=for-the-badge&logo=reddit&logoColor=white"/></a>
