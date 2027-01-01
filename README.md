@@ -1,4 +1,4 @@
-<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&pause=1000&color=4A78EB&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Zeorat;AI+%2F+ML+Enthusiast;and+a+bit+of+Game+Developer" alt="Hi, I'm Zeorat"/></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&pause=1000&color=4A78EB&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Zeorat;I'm+an+AI+%2F+ML+Enthusiast;and+a+bit+of+Game+Developer" alt="Hi, I'm Zeorat"/></p>
 
 <p align="center"><img src="./banner.svg" alt="Zeorat banner" width="100%"/></p>
 
