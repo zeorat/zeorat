@@ -7,7 +7,7 @@
   <a href="https://x.com/zeorat0x"><img alt="X" src="https://img.shields.io/badge/X-070A1F?style=for-the-badge&logo=x&logoColor=white"/></a>
 </p>
 
-## [X˶˶] My stack
+## [X˶˶> My stack
 
 <h3 align="center">Machine Learning</h3>
 
@@ -111,7 +111,7 @@
 
 ---
 
-## [X˶˶] GitHub stats
+## [X˶˶> GitHub stats
 
 <p align="center">
   <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=zeorat&hide_border=true&background=070A1F&ring=4A78EB&fire=6E5CDC&currStreakLabel=4A78EB&sideLabels=C5CDF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B95C9"/>
