@@ -8,7 +8,6 @@
 </p>
 
 ---
-
 ## [Æ˶> My stack
 
 <h3 align="center">Machine Learning</h3>
@@ -112,7 +111,6 @@
 </table>
 
 ---
-
 ## [Æ˶> GitHub stats
 
 <p align="center">
