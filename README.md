@@ -86,8 +86,8 @@
       <br><b>C#</b>
     </td>
     <td align="center" width="120">
-      <img src="https://placehold.co/96x96/4A78EB/FFFFFF.svg?text=ASM&font=roboto" width="48" height="48" alt="Assembly"/>
-      <br><b>Assembly</b>
+      <img src="https://cdn.simpleicons.org/rust/4A78EB" width="48" height="48" alt="Rust"/>
+      <br><b>Rust</b>
     </td>
   </tr>
 </table>
